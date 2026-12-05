@@ -87,11 +87,6 @@ def validate_profile(form):
 
     cleaned["birthdate"] = birthdate
 
-    portfolio = form.get("portfolio", "").strip()
-    if portfolio != "" and not GITHUB.match(portfolio):
-        errors["portfolio"] = "Use a GitHub URL."
-    cleaned["portfolio"] = portfolio
-
 
     portfolio = form.get("portfolio", "").strip()
     if portfolio != "" and not GITHUB.match(portfolio):
